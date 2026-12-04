@@ -1,10 +1,13 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>SignConnect Login</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -12,28 +15,18 @@
 
 <div class="phone">
 
-    <!-- HEADER -->
-    <div class="header">
+    <!-- SIGNCONNECT BANNER -->
+    <div class="banner">
 
-        <img src="image/logo.png.jpeg" class="logo">
-
-        <h1>SignConnect</h1>
-
-        <p>Communication Without Barriers</p>
-
-    </div>
-
-    <!-- HERO IMAGE -->
-    <div class="hero">
-
-        <img src="image/girl.png.jpeg" class="girl">
+        <img src="image/signconnect-banner.webp.png"
+             alt="SignConnect Communication Without Barriers">
 
     </div>
 
     <!-- LOGIN CARD -->
     <div class="login-card">
 
-        <form id="loginForm">
+        <form id="loginForm" autocomplete="off">
 
             <h2>WELCOME!</h2>
 
@@ -46,10 +39,12 @@
 
                 <span class="icon">✉</span>
 
-                <input type="email"
-                       placeholder="Email Address"
-                       id="email"
-                       required>
+                <input
+    type="email"
+    id="email"
+    placeholder="Email Address"
+    autocomplete="off"
+    required>
 
             </div>
 
@@ -58,10 +53,12 @@
 
                 <span class="icon">🔒</span>
 
-                <input type="password"
-                       placeholder="Password"
-                       id="password"
-                       required>
+                <input
+    type="password"
+    id="password"
+    placeholder="Password"
+    autocomplete="new-password"
+    required>
 
             </div>
 
@@ -91,7 +88,9 @@
     </div>
 
     <!-- BOTTOM WAVE -->
-    <img src="image/wave.png.jpeg" class="wave" alt="Wave">
+    <img src="image/wave.png.jpeg"
+         class="wave"
+         alt="Wave">
 
 </div>
 

@@ -1,7 +1,11 @@
 
+
 package com.signbridge.ai;
 
 import android.os.Bundle;
+import android.content.Intent;
+import android.widget.TextView;
+
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -32,5 +36,13 @@ public class MainActivity extends AppCompatActivity {
 
                     return insets;
                 });
+
+        TextView signUp = findViewById(R.id.goToRegister);
+
+        signUp.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this,
+                    RegisterActivity.class);
+            startActivity(intent);
+        });
     }
 }

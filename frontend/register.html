@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignConnect Register</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="phone">
+
+    
+
+    <!-- BOY IMAGE -->
+    <div class="hero">
+
+        <img src="image/SignConnect Boy.webp.png" class="boy" alt="Boy">
+
+    </div>
+
+    <!-- REGISTER CARD -->
+    <div class="login-card">
+
+        <form id="registerForm">
+
+            <h2>CREATE ACCOUNT</h2>
+
+            <p class="subtitle">
+                Join SignConnect and start communicating without barriers.
+            </p>
+
+            <!-- FULL NAME -->
+            <div class="input-box">
+
+                <span class="icon">👤</span>
+
+                <input
+                    type="text"
+                    id="fullname"
+                    placeholder="Full Name"
+                    required>
+
+            </div>
+
+            <!-- EMAIL -->
+            <div class="input-box">
+
+                <span class="icon">✉</span>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required>
+
+            </div>
+
+            <!-- MOBILE -->
+            <div class="input-box">
+
+                <span class="icon">📱</span>
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    placeholder="Mobile Number"
+                    maxlength="10"
+                    required>
+
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="input-box">
+
+                <span class="icon">🔒</span>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    required>
+
+            </div>
+
+            <!-- CONFIRM PASSWORD -->
+            <div class="input-box">
+
+                <span class="icon">🔒</span>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    required>
+
+            </div>
+
+            <button type="submit" class="login-btn">
+                Create Account →
+            </button>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <p class="signup">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </form>
+
+    </div>
+
+    <!-- WAVE -->
+    <img src="image/wave.png.jpeg" class="wave" alt="Wave">
+
+</div>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>
