@@ -6,7 +6,86 @@
     android:orientation="vertical"
     android:background="#F4F7FF">
 
-    <!-- SCROLLABLE PAGE CONTENT -->
+    <!-- BLUE HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="#0754D5">
+
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:text="☰"
+            android:textSize="28sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="SignConnect"
+            android:textColor="#FFFFFF"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:paddingStart="12dp"/>
+
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:text="🔔"
+            android:textSize="23sp"
+            android:gravity="center"/>
+
+    </LinearLayout>
+
+    <!-- WELCOME SECTION -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="22dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hello, User!"
+                android:textSize="27sp"
+                android:textStyle="bold"
+                android:textColor="#172B4D"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Let's communicate together"
+                android:textSize="15sp"
+                android:textColor="#64748B"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:gravity="center"
+            android:text="♿"
+            android:textSize="30sp"
+            android:background="@drawable/home_circle"/>
+
+    </LinearLayout>
+
+    <!-- FEATURE CARDS AREA -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -16,93 +95,17 @@
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical">
-
-            <!-- BLUE HEADER -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="75dp"
-                android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:paddingStart="20dp"
-                android:paddingEnd="20dp"
-                android:background="#0754D5">
-
-                <TextView
-                    android:layout_width="40dp"
-                    android:layout_height="wrap_content"
-                    android:text="☰"
-                    android:textSize="28sp"
-                    android:textColor="#FFFFFF"
-                    android:gravity="center"/>
-
-                <TextView
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="SignConnect"
-                    android:textColor="#FFFFFF"
-                    android:textSize="23sp"
-                    android:textStyle="bold"
-                    android:paddingStart="12dp"/>
-
-                <TextView
-                    android:layout_width="40dp"
-                    android:layout_height="wrap_content"
-                    android:text="🔔"
-                    android:textSize="23sp"
-                    android:gravity="center"/>
-
-            </LinearLayout>
-
-            <!-- WELCOME SECTION -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical"
-                android:padding="22dp">
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Hello, User!"
-                        android:textSize="27sp"
-                        android:textStyle="bold"
-                        android:textColor="#172B4D"/>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Let's communicate together"
-                        android:textSize="15sp"
-                        android:textColor="#64748B"
-                        android:layout_marginTop="5dp"/>
-
-                </LinearLayout>
-
-                <TextView
-                    android:layout_width="55dp"
-                    android:layout_height="55dp"
-                    android:gravity="center"
-                    android:text="♿"
-                    android:textSize="30sp"
-                    android:background="@drawable/home_circle"/>
-
-            </LinearLayout>
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp">
 
             <!-- SPEECH TO TEXT CARD -->
             <LinearLayout
                 android:id="@+id/speechToText"
                 android:layout_width="match_parent"
-                android:layout_height="110dp"
+                android:layout_height="150dp"
                 android:layout_marginStart="18dp"
                 android:layout_marginEnd="18dp"
                 android:layout_marginBottom="15dp"
@@ -112,11 +115,11 @@
                 android:background="@drawable/home_blue_card">
 
                 <TextView
-                    android:layout_width="65dp"
-                    android:layout_height="65dp"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:gravity="center"
                     android:text="🎤"
-                    android:textSize="32sp"
+                    android:textSize="40sp"
                     android:background="@drawable/home_blue_circle"/>
 
                 <LinearLayout
@@ -130,7 +133,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Speech to Text"
-                        android:textSize="19sp"
+                        android:textSize="22sp"
                         android:textStyle="bold"
                         android:textColor="#17365D"/>
 
@@ -157,7 +160,7 @@
             <LinearLayout
                 android:id="@+id/textToSpeech"
                 android:layout_width="match_parent"
-                android:layout_height="110dp"
+                android:layout_height="150dp"
                 android:layout_marginStart="18dp"
                 android:layout_marginEnd="18dp"
                 android:layout_marginBottom="15dp"
@@ -167,11 +170,11 @@
                 android:background="@drawable/home_green_card">
 
                 <TextView
-                    android:layout_width="65dp"
-                    android:layout_height="65dp"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:gravity="center"
                     android:text="🔊"
-                    android:textSize="30sp"
+                    android:textSize="40sp"
                     android:background="@drawable/home_green_circle"/>
 
                 <LinearLayout
@@ -185,7 +188,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Text to Speech"
-                        android:textSize="19sp"
+                        android:textSize="22sp"
                         android:textStyle="bold"
                         android:textColor="#145B43"/>
 
@@ -212,7 +215,7 @@
             <LinearLayout
                 android:id="@+id/signRecognition"
                 android:layout_width="match_parent"
-                android:layout_height="110dp"
+                android:layout_height="150dp"
                 android:layout_marginStart="18dp"
                 android:layout_marginEnd="18dp"
                 android:layout_marginBottom="20dp"
@@ -222,11 +225,11 @@
                 android:background="@drawable/home_purple_card">
 
                 <TextView
-                    android:layout_width="65dp"
-                    android:layout_height="65dp"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
                     android:gravity="center"
                     android:text="🤟"
-                    android:textSize="30sp"
+                    android:textSize="40sp"
                     android:background="@drawable/home_purple_circle"/>
 
                 <LinearLayout
@@ -240,7 +243,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Sign Language Recognition"
-                        android:textSize="17sp"
+                        android:textSize="20sp"
                         android:textStyle="bold"
                         android:textColor="#49358A"/>
 
@@ -263,37 +266,8 @@
 
             </LinearLayout>
 
-            <!-- OUR MISSION -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="18dp"
-                android:layout_marginEnd="18dp"
-                android:layout_marginBottom="20dp"
-                android:orientation="vertical"
-                android:padding="20dp"
-                android:background="@drawable/home_mission_card">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Our Mission"
-                    android:textSize="20sp"
-                    android:textStyle="bold"
-                    android:textColor="#174A91"/>
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Our mission is to make communication simple and accessible for everyone through technology."
-                    android:textSize="14sp"
-                    android:textColor="#405675"
-                    android:lineSpacingExtra="4dp"
-                    android:layout_marginTop="8dp"/>
-
-            </LinearLayout>
-
         </LinearLayout>
+
     </ScrollView>
 
     <!-- FIXED BOTTOM NAVIGATION -->
