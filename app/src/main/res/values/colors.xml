@@ -1,0 +1,9 @@
+
+<resources>
+    <color name="primary_blue">#145BEA</color>
+    <color name="dark_blue">#101F49</color>
+    <color name="light_blue">#EAF2FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="green">#18A875</color>
+    <color name="purple">#7963E8</color>
+</resources>
