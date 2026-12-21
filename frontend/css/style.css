@@ -1,0 +1,196 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #dfe8f7;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+/* PHONE CONTAINER */
+.phone {
+    width: 390px;
+    background: white;
+    border: 5px solid #0A2E8A;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+
+/* SIGNCONNECT BANNER */
+.banner {
+    width: 100%;
+    background: white;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* LOGIN CARD */
+.login-card {
+    background: #ffffff;
+    margin: 20px 15px;
+    padding: 30px 22px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 2;
+}
+
+.login-card h2 {
+    color: #102653;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+/* SUBTITLE */
+.subtitle {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+/* INPUT FIELDS */
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d0d5df;
+    border-radius: 15px;
+    padding: 0 15px;
+    margin-bottom: 15px;
+    height: 58px;
+    background: #fff;
+}
+
+.icon {
+    font-size: 22px;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.input-box input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 17px;
+    color: #000;
+    padding: 0;
+    margin: 0;
+}
+
+.input-box input::placeholder {
+    color: #778198;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+    display: block;
+    text-align: right;
+    margin: 15px 0 20px;
+    color: #1e5eff;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    width: 100%;
+    height: 58px;
+    background: #1e5eff;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #084298;
+}
+
+/* DIVIDER */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    color: #777;
+    font-size: 17px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+/* SIGNUP */
+.signup {
+    font-size: 17px;
+    color: #102653;
+    margin-bottom: 20px;
+}
+
+.signup a {
+    color: #1e5eff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* BOTTOM WAVE */
+.wave {
+    width: 100%;
+    display: block;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 420px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .phone {
+        width: 100%;
+    }
+
+}
+/* HERO IMAGE */
+.hero {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boy {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
