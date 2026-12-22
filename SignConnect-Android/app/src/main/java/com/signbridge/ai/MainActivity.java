@@ -1,9 +1,9 @@
-
 package com.signbridge.ai;
 
 import android.os.Bundle;
 import android.content.Intent;
 import android.widget.TextView;
+import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -21,13 +21,6 @@ public class MainActivity extends AppCompatActivity {
 
         setContentView(R.layout.activity_main);
 
-        // LOGIN TO HOME PAGE
-        findViewById(R.id.loginButton).setOnClickListener(v -> {
-            Intent intent = new Intent(MainActivity.this, HomeActivity.class);
-            startActivity(intent);
-        });
-
-        // WINDOW INSETS
         ViewCompat.setOnApplyWindowInsetsListener(
                 findViewById(R.id.main), (v, insets) -> {
 
@@ -43,12 +36,23 @@ public class MainActivity extends AppCompatActivity {
                     return insets;
                 });
 
-        // SIGN UP TO REGISTER PAGE
         TextView signUp = findViewById(R.id.goToRegister);
 
         signUp.setOnClickListener(v -> {
-            Intent intent = new Intent(MainActivity.this,
-                    RegisterActivity.class);
+            Intent intent = new Intent(
+                    MainActivity.this,
+                    RegisterActivity.class
+            );
+            startActivity(intent);
+        });
+
+        Button loginButton = findViewById(R.id.loginButton);
+
+        loginButton.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    MainActivity.this,
+                    HomeActivity.class
+            );
             startActivity(intent);
         });
     }
